@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Dosis', sans-serif;
+}
+.navbar {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+ .logo {
+    font-size: 24px;
+    font-weight: bold;
+ }
+ ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+ }
+ul li {
+    display: inline;
+}
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+    transition: color 3s;
+}
+ul li a:hover {
+    color: rgb(44, 37, 37);
+}
+ #about {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 20px;
+        gap: 40px;
+ }
+ .about {
+    margin: 20px;
+    font-size: 34px;
+
+ }
+    span {
+        color: gold;
+        font-weight: bold;
+    }
+    p {
+        font-size: 20px;
+        color: #555;
+        max-width: 600px;
+        margin: 20px;
+    }
+    .text-container {
+        flex: 1;
+    }
+    .image-container {
+    flex: 0 0 auto;
+    text-align: center;
+
+    }
+    .jack {
+        width: 300px;
+        height: 300px;
+        border-radius: 50px;
+        margin: 20px;
+        object-fit: cover;
+    }
+
+    #projects {
+        background-color: #f4f4f4;
+        padding: 50px 20px;
+        text-align: center;
+    }
+    #projects h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+    .project-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .project-item {
+        background-color: white;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 20px;
+        width: 300px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project-item:hover {   
+        transform: translateY(-5px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .project-item h3 {
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+    .project-item p {
+        font-size: 16px;
+        color: #666;
+    }
+    .asphalt {
+        background: linear-gradient(30deg, #ff7e5f, #650fc7);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s;
+    }
+    .aunty {
+        background: linear-gradient(30deg, #624be6, #25b0c9);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s;
+    }
+
+.todo {
+        background: linear-gradient(30deg, #53ad7925, #28f3d1);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s;
+}
+
+    .todo:hover{
+        background-color: #555;
+    }
+
+    #skills {
+        padding: 50px 20px;
+        text-align: center;
+    }
+    #skills h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+    .skill-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .skill-item {
+        background-color: #f4f4f4;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 20px;
+        width: 150px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .skill-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .skill-list li {
+        font-size: 18px;
+        color: #333;
+    }
+      .fa-html5 {
+        font-size: 24px;
+        margin-bottom: 10px;
+        color: #ff7e5f;
+     }
+        .fa-css3-alt {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #624be6;
+        }
+        .fa-js {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #f7df1e;
+        }
+        .fa-bootstrap {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #800080;
+        }
+        .fa-github {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #000;
+        }
+        #contact {
+        background-color: #f4f4f4;
+        padding: 50px 20px;
+        text-align: center;
+        }
+        .contact {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        #contact p {
+            font-size: 18px;
+            color: #555;
+            max-width: 600px;
+            margin: 10px auto;
+        }
+        .fa-linkedin {
+            color: #0e76a8;
+        }
+        .fa-envelope {
+            color: #d44638;
+        }
+        footer {
+            background-color: orange;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+        footer p {
+            margin: 0;
+            font-size: 14px;
+            text-align: center;
+        }
+
+     @media (max-width: 768px) {
+        #about {
+          flex-direction: column;
+          text-align: center;
+        }
+        
+        .image-container {
+          order: -1;
+          margin-bottom: 20px;
+        }
+      }
